@@ -1,0 +1,9 @@
+topnav:
+  - title: Home
+    url: /apollo-service/
+  - title: About
+    url: /apollo-service/about
+  - title: Contact
+    url: /apollo-service/contact
+  - title: Sign up
+    url: https://apollo-portal.genome.edu.au/sign-up
