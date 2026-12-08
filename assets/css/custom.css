@@ -1,0 +1,49 @@
+/* Custom styles for Apollo Service */
+
+/* Two-column layout for homepage */
+.index-main-container {
+  display: flex;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.index-panel {
+  flex: 1;
+}
+
+.index-left-panel {
+  background-color: #f5f5f5;
+  padding: 2rem;
+  border-radius: 8px;
+  border-left: 4px solid #205a86;
+}
+
+.index-right-panel {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.emphasis {
+  display: inline-block;
+  background-color: #205a86;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.emphasis:hover {
+  background-color: #1a4563;
+  text-decoration: none;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .index-main-container {
+    flex-direction: column;
+  }
+}
