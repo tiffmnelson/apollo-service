@@ -1,9 +1,17 @@
 ---
-title: Contact
+title: Contact Us
+description: Get in touch with the Australian Apollo Service team
+layout: page
 ---
 
-# Contact Us
+## Contact the Apollo Service Team
 
-Email: apollo-support@genome.edu.au
+For all enquiries about the Australian Apollo Service, please contact us:
 
-[Back to home](/)
+**Email**: [apollo-support@genome.edu.au](mailto:apollo-support@genome.edu.au)
+
+**Response time**: We aim to respond to all enquiries within 1–2 business days.
+
+## Website
+
+[Australian Apollo Service Portal](https://apollo-portal.genome.edu.au/)
