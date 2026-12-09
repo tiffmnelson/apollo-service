@@ -1,4 +1,7 @@
+# see https://github.com/ELIXIR-Belgium/elixir-toolkit-theme
 title: Australian Apollo Service
+topnav_title: Australian Apollo Service
+gtag: G-D6F9NNJN7T
 description: Web-based genome curation and editing tools for Australian researchers
 url: https://tiffmnelson.github.io/apollo-service
 baseurl: /apollo-service
