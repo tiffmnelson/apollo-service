@@ -9,6 +9,8 @@ remote_theme: ELIXIR-Belgium/elixir-toolkit-theme@2.5.0
 theme_variables:
   theme_color: 205a86
   sidebar_position: right
+  topnav:
+    brand_logo: assets/img/Australian-Biocommons-Logo-Horizontal-RGB.png
 
 exclude:
   - README.md
