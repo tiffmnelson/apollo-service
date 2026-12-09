@@ -140,25 +140,26 @@ pre {
     flex-direction: column;
   }
 }
-/* Logo sizing */
-.navbar-brand img {
-  max-width: 100px;
+/* Aggressive logo sizing */
+img {
+  max-width: 100%;
   height: auto;
 }
 
-.topnav img {
-  max-width: 100px;
-  height: auto;
+.topnav img,
+.navbar img,
+.brand-logo img,
+[class*="logo"] img {
+  max-width: 150px !important;
+  height: auto !important;
+  width: 150px !important;
 }
 
-/* Alternative: if logo is in a specific container */
-.brand-logo {
-  max-width: 100px;
-  height: auto;
+/* Direct image sizing */
+img[src*="logo"],
+img[src*="Logo"],
+img[src*="brand"] {
+  max-width: 150px !important;
+  height: auto !important;
 }
 
-img[alt*="logo"],
-img[alt*="Logo"] {
-  max-width: 100px;
-  height: auto;
-}
