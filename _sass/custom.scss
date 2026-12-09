@@ -159,4 +159,23 @@ aside:last-of-type {
 aside:first-of-type {
   display: block !important;
 }
+/* IMPORTANT: Keep sidebar links clickable */
+.sidebar a,
+.nav-list a,
+[class*="sidebar"] a,
+aside a {
+  pointer-events: auto !important;
+  cursor: pointer !important;
+  display: block !important;
+  visibility: visible !important;
+}
+
+/* Ensure sidebar is interactive */
+.sidebar,
+.side-bar,
+aside,
+[class*="sidebar"] {
+  pointer-events: auto !important;
+  z-index: 100 !important;
+}
 
