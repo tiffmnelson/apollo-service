@@ -1,1 +1,135 @@
+// Custom styles for Apollo Service
+
+// Color scheme
+$primary-color: #205a86;
+$secondary-color: #f5f5f5;
+$accent-color: #1a4563;
+
+// Logo sizing
+.topnav img,
+.navbar img,
+.brand-logo img,
+.navbar-brand img,
+[class*="logo"] img,
+img[src*="logo"],
+img[src*="Logo"],
+img[src*="brand"] {
+  max-width: 150px !important;
+  height: auto !important;
+  width: 150px !important;
+  display: block !important;
+}
+
+// Ensure container doesn't expand
+.navbar-brand,
+.topnav-brand,
+[class*="brand"] {
+  max-width: 150px !important;
+}
+
+// Homepage layout
+.index-main-container {
+  display: flex;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.index-panel {
+  flex: 1;
+}
+
+.index-left-panel {
+  background-color: $secondary-color;
+  padding: 2rem;
+  border-radius: 8px;
+  border-left: 4px solid $primary-color;
+}
+
+.index-right-panel {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+// Call-to-action button
+.emphasis {
+  display: inline-block;
+  background-color: $primary-color;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: $accent-color;
+    text-decoration: none;
+  }
+}
+
+// Headings
+h1, h2, h3 {
+  color: $primary-color;
+}
+
+// Links
+a {
+  color: $primary-color;
+
+  &:hover {
+    color: $accent-color;
+  }
+}
+
+// Tables
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0;
+
+  th {
+    background-color: $primary-color;
+    color: white;
+    padding: 0.75rem;
+    text-align: left;
+  }
+
+  td {
+    border: 1px solid #ddd;
+    padding: 0.75rem;
+  }
+
+  tr:nth-child(even) {
+    background-color: $secondary-color;
+  }
+}
+
+// Code blocks
+code {
+  background-color: $secondary-color;
+  padding: 0.2rem 0.4rem;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+}
+
+pre {
+  background-color: $secondary-color;
+  padding: 1rem;
+  border-radius: 4px;
+  overflow-x: auto;
+}
+
+// Responsive design
+@media (max-width: 768px) {
+  .index-main-container {
+    flex-direction: column;
+  }
+
+  .navbar {
+    flex-direction: column;
+  }
+}
 
