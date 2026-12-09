@@ -132,4 +132,26 @@ pre {
     flex-direction: column;
   }
 }
+// Hide right sidebar (but keep left sidebar)
+.sidebar-right,
+.right-sidebar,
+[class*="right-sidebar"],
+[class*="right-panel"],
+aside.right,
+.sidebar:not(.left-sidebar) {
+  display: none !important;
+}
 
+// Hide top navigation bar
+.topnav,
+.navbar,
+nav[class*="top"],
+header[class*="top"] {
+  display: none !important;
+}
+
+// Hide breadcrumbs
+.breadcrumb,
+[class*="breadcrumb"] {
+  display: none !important;
+}
