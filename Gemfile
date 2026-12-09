@@ -1,8 +1,5 @@
 source "https://rubygems.org"
 
-gem "jekyll", "~> 4.3.0"
+gem "github-pages", "~> 228"
 gem "jekyll-remote-theme"
-gem "jekyll-sitemap"
-gem "jekyll-github-metadata"
 gem "jemoji"
-gem "elixir-toolkit-theme-plugins"
