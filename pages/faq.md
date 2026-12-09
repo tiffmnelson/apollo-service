@@ -1,5 +1,5 @@
 ---
-title: Loading Genomes and Annotation Files
+title: FAQs
 description: How to prepare and upload genome assemblies and annotations to Apollo
 ---
 
