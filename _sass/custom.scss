@@ -132,37 +132,31 @@ pre {
     flex-direction: column;
   }
 }
-// Hide top navigation bar completely
-.topnav,
+// Hide top navigation (ELIXIR theme)
+.navbar-expand-lg,
 .navbar,
-header nav,
-nav.navbar-expand-lg {
+.navbar-light {
   display: none !important;
 }
 
-// Hide right sidebar
-.sidebar-right,
-.right-sidebar,
-aside:not(.sidebar-left),
-.col-md-3:last-of-type {
+// Hide right sidebar (ELIXIR theme)
+.col-md-3:last-child,
+.sidebar:last-of-type,
+aside:last-of-type {
   display: none !important;
 }
 
-// Make main content full width
-main,
-.main-content,
-.col-md-9,
-.content-wrapper {
+// Expand main content to full width
+.col-md-9 {
   width: 100% !important;
   max-width: 100% !important;
-  margin-right: 0 !important;
+  flex: 0 0 100% !important;
 }
 
-// Keep left sidebar visible
-.sidebar,
-.sidebar-left,
-.col-md-3:first-of-type,
-aside.sidebar {
+// Keep left sidebar
+.col-md-3:first-child,
+.sidebar:first-of-type,
+aside:first-of-type {
   display: block !important;
 }
 
