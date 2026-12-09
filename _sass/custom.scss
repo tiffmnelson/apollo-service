@@ -132,26 +132,37 @@ pre {
     flex-direction: column;
   }
 }
-// Hide right sidebar (but keep left sidebar)
-.sidebar-right,
-.right-sidebar,
-[class*="right-sidebar"],
-[class*="right-panel"],
-aside.right,
-.sidebar:not(.left-sidebar) {
-  display: none !important;
-}
-
-// Hide top navigation bar
+// Hide top navigation bar completely
 .topnav,
 .navbar,
-nav[class*="top"],
-header[class*="top"] {
+header nav,
+nav.navbar-expand-lg {
   display: none !important;
 }
 
-// Hide breadcrumbs
-.breadcrumb,
-[class*="breadcrumb"] {
+// Hide right sidebar
+.sidebar-right,
+.right-sidebar,
+aside:not(.sidebar-left),
+.col-md-3:last-of-type {
   display: none !important;
 }
+
+// Make main content full width
+main,
+.main-content,
+.col-md-9,
+.content-wrapper {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-right: 0 !important;
+}
+
+// Keep left sidebar visible
+.sidebar,
+.sidebar-left,
+.col-md-3:first-of-type,
+aside.sidebar {
+  display: block !important;
+}
+
