@@ -1,4 +1,16 @@
 subitems:
+  - title: Accessing the Service
+    url: /apollo-service/pages/accessing-the-service
+  - title: Loading Genomes
+    url: /apollo-service/pages/loading-genomes
+  - title: Manual Annotation
+    url: /apollo-service/pages/manual-annotation
+  - title: JBrowse Visualisation
+    url: /apollo-service/pages/jbrowse-visualisation
+  - title: Exporting & Sharing
+    url: /apollo-service/pages/exporting-sharing
+  - title: FAQ
+    url: /apollo-service/pages/faq
   - title: About
     url: /apollo-service/about
   - title: Contact
