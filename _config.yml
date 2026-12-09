@@ -22,7 +22,7 @@ defaults:
       type: "pages"
     values:
       layout: page
-      sidebar: false
+      sidebar: main
 
 plugins:
   - jekyll-remote-theme
