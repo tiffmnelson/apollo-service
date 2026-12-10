@@ -13,7 +13,7 @@ layout: page
     
     <p>Apollo Portal is free to use for Australian-based research groups and research consortia and is resourced to support genomes of any size.</p>
     
-    <a class="emphasis" href="https://apollo-portal.genome.edu.au/sign-up">Sign up for an account</a>
+    <a class="emphasis" href="https://forms.gle/vGqqb1LscmkLeB139">Apply for an Apollo instance</a>
   </aside>
   
   <main class="index-panel index-right-panel">
