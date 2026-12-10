@@ -1,0 +1,12 @@
+- title: "Request an Apollo Instance"
+  type: new
+  url: https://apollo-portal.genome.edu.au/sign-up
+- title: "View Documentation"
+  type: existing
+  url: /pages/accessing-the-service
+- title: "Contact Support"
+  type: existing
+  url: /pages/contact
+- title: "View Hosted Genomes"
+  type: existing
+  url: /pages/genomes
