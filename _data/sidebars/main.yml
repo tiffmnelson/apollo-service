@@ -2,7 +2,9 @@ subitems:
   - title: Home
     url: /
   - title: About
-    url: /about
+    url: /pages/about
+  - title: News and Events
+    url: /pages/news-events
   - title: Accessing the Service
     url: /pages/accessing-the-service
   - title: Loading Genomes
@@ -15,7 +17,7 @@ subitems:
     url: /pages/exporting-sharing
   - title: FAQ
     url: /pages/faq
-  - title: Acknowledging Apollo Service
+  - title: Acknowledging the Apollo Service
     url: /pages/acknowledgements
   - title: Contact
     url: /pages/contact
