@@ -1,7 +1,7 @@
-subitems:
-  - title: About
-    url: /about
-  - title: News & Events
-    url: /pages/news-events
-    # Empty topnav - hides the navigation bar
+#subitems:
+# - title: About
+#   url: /about
+# - title: News & Events
+#   url: /pages/news-events
+# Empty topnav - hides the navigation bar
 
