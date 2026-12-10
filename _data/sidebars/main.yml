@@ -4,7 +4,7 @@ subitems:
   - title: News and Events
     url: /pages/news-events
   - title: Accessing the Service
-    url: /pages/accessing-the-service
+    url: /accessing-the-service
   - title: Loading Genomes
     url: /pages/loading-genomes
   - title: Manual Annotation
