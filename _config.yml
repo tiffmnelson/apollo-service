@@ -1,6 +1,7 @@
 title: Australian Apollo Service
 topnav_title: Australian Apollo Service
 repository: tiffmnelson/apollo-service
+baseurl: /apollo-service
 description: Web-based genome curation and editing tools for Australian researchers
 remote_theme: ELIXIR-Belgium/elixir-toolkit-theme
 gtag: G-D6F9NNJN7T
