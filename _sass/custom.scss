@@ -209,14 +209,3 @@ header,
 [class*="header-container"] {
   display: none !important;
 }
-/* Hide active page background */
-.nav-list .nav-list-item {
-  background-color: transparent !important;
-}
-
-.nav-list .nav-list-item a {
-  background-color: transparent !important;
-  box-shadow: none !important;
-}
-
-
