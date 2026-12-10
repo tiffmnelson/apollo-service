@@ -28,4 +28,4 @@ The Australian Apollo Service is supported by:
 
 ## How to Cite
 
-> This work was supported by the Australian Apollo Service https://apollo-portal.genome.edu.au/ provided by Australian BioCommons and Operational Partners.
+> This work was supported by the Australian Apollo Service https://TO BE UPDATED/ provided by Australian BioCommons and Operational Partners.
