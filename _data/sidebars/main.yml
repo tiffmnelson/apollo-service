@@ -1,4 +1,8 @@
 subitems:
+  - title: Home
+    url: /
+  - title: About
+    url: /about
   - title: Accessing the Service
     url: /pages/accessing-the-service
   - title: Loading Genomes
@@ -11,7 +15,6 @@ subitems:
     url: /pages/exporting-sharing
   - title: FAQ
     url: /pages/faq
-  - title: About
-    url: /about
   - title: Contact
     url: /contact
+
