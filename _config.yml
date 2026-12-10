@@ -14,6 +14,7 @@ theme_variables:
   sidebar_position: right
   topnav:
     brand_logo: assets/img/Australian-Biocommons-Logo-Horizontal-RGB.png
+  show_topnav: false
 
 exclude:
   - README.md
