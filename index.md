@@ -1,33 +1,40 @@
 ---
-title: About the Australian Apollo Service
-description: Service overview, operations, and funding
+title: Australian Apollo Service
+description: Web-based genome curation and editing tools for Australian researchers
 layout: page
 ---
 
-## What is the Australian Apollo Service?
-
-The Australian Apollo Service is a workbench for visualising, manipulating, analysing and interpreting life science data — specifically genome assemblies and genome annotations, and enabling the manual curation of genome annotations.
-
-Apollo is a web-based tool for real-time collaborative curation and editing of genome annotations. The Australian Apollo Service provides hosted Apollo instances for Australian-based research groups and consortia, eliminating the need for local installation and system administration.
-
-## Who Operates the Service?
-
-The Australian Apollo Service is operated by:
-
-- **Australian BioCommons** (hosted by The University of Melbourne) — overall service coordination
-- **QCIF** (Queensland Cyber Infrastructure Foundation) — instance hosting and management
-- **The University of Queensland** — technical support and development
-
-## Funding and Support
-
-The Australian Apollo Service is supported by:
-
-- **Bioplatforms Australia** — funding and strategic direction
-- **ARDC** (Australian Research Data Commons) — infrastructure support
-- **AARNet** — network infrastructure
-- **Pawsey Supercomputing Research Centre** — computational resources
-- **NCRIS** (National Collaborative Research Infrastructure Strategy) — core funding
+<div class="index-main-container">
+  <aside class="index-panel index-left-panel">
+    <h2>Australian Apollo Service</h2>
+    <p>The Australian Apollo Service provides web-based genome curation and editing tools for researchers. Apollo is a web-browser accessible system facilitating real-time collaborative curation and genome annotation editing.</p>
+    
+    <p>We provide a hosted Apollo Portal where your genome assembly and supporting evidence files can be hosted, and all the system administration is taken care of, so you and your team can focus on the annotation curation itself.</p>
+    
+    <p>Apollo Portal is free to use for Australian-based research groups and research consortia and is resourced to support genomes of any size.</p>
+    
+    <a class="emphasis" href="https://apollo-portal.genome.edu.au/sign-up">Sign up for an account</a>
+  </aside>
+  
+  <main class="index-panel index-right-panel">
+    <h2>Quick Start</h2>
+    <ol>
+      <li><a href="/pages/accessing-the-service">Apply for an Apollo Instance</a></li>
+      <li><a href="/pages/loading-genomes">Prepare your data files</a></li>
+      <li><a href="/pages/loading-genomes">Upload genome assembly and annotations</a></li>
+      <li><a href="/pages/manual-annotation">Perform manual annotation</a></li>
+      <li><a href="/pages/jbrowse-visualisation">Visualise with JBrowse</a></li>
+      <li><a href="/pages/exporting-sharing">Export and share annotations</a></li>
+    </ol>
+  </main>
+</div>
 
 ## How to Cite
 
 > This work was supported by the Australian Apollo Service https://apollo-portal.genome.edu.au/ provided by Australian BioCommons and Operational Partners.
+
+## Acknowledgements
+
+The authors acknowledge the support of Australian BioCommons which is enabled by NCRIS via Bioplatforms Australia funding.
+
+The Australian Apollo Service is operated by QCIF and underpinned by computational resources provided by the Pawsey Supercomputing Research Centre and the ARDC Nectar Research Cloud hosted by AARNet.
