@@ -185,14 +185,28 @@ aside,
 aside.toc {
   display: none !important;
 }
-/* Hide top navigation bar completely */
+/* NUCLEAR: Hide top navigation bar */
 .navbar,
 .navbar-expand-lg,
 .navbar-light,
 nav,
 header,
 [class*="topnav"],
-[class*="top-nav"] {
+[class*="top-nav"],
+.navbar-brand,
+.navbar-toggler {
   display: none !important;
   visibility: hidden !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
 }
+
+/* Hide any nav containers */
+[role="navigation"],
+[class*="nav-container"],
+[class*="header-container"] {
+  display: none !important;
+}
+
