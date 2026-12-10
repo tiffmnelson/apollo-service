@@ -1,0 +1,52 @@
+# List of contributors
+#
+# reference maintainers/contributors by their name used in contributors metadata section on the pages.
+
+Tiff Nelson:
+  git: tiffmnelson
+  email: tiff.nelson@unimelb.edu.au
+  orcid: 0000-0002-5341-312X
+  role: lead
+  affiliation: Australian BioCommons / University of Melbourne
+
+Mike Thang:
+  git: mthang
+  email: mike.thang@uq.edu.au
+  orcid: null
+  role: Technical
+  affiliation: University of Queensland
+
+Efren Gonzalez:
+  git: chefren
+  email: efren.gonzalez@unimelb.edu.au
+  orcid: null
+  role: Technical
+  affiliation: Australian BioCommons / University of Melbourne
+
+Cameron Hyde:
+  git: neoformit
+  email: cameron.hyde@qcif.edu.au
+  orcid: 0000-0002-5913-9766
+  role: Technical
+  affiliation: QCIF
+
+Nigel Ward:
+  git: nigelward
+  email: nigel.ward@uq.edu.au
+  orcid: 0000-0002-8283-6279
+  role: Technical
+  affiliation: Australian BioCommons / University of Queensland
+
+Lisa Phippard:
+  git: null
+  email: lisa.phippard@unimelb.edu.au
+  orcid: 0000-0001-8198-9735
+  role: Engagement
+  affiliation: Australian BioCommons / University of Melbourne
+
+Steven Manos:
+  git: smanosmxm
+  email: steven.manos@unimelb.edu.au
+  orcid: null
+  role: Technical
+  affiliation: Australian BioCommons / University of Melbourne
