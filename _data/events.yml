@@ -1,0 +1,13 @@
+# List of events
+
+- name: Apollo Service User Group Meeting
+  date: 2025-06-15
+  location: Online
+  description: Join us for the Apollo Service User Group Meeting featuring updates on Apollo, infrastructure, and presentations from Apollo-supported researchers.
+  url: https://www.biocommons.org.au/events/apollo-users
+
+- name: Introduction to Genome Annotation with Apollo
+  date: 2025-05-20
+  location: Online
+  description: Learn the basics of genome annotation using the Australian Apollo Service. This webinar covers loading genomes, manual curation, and best practices.
+  url: https://www.biocommons.org.au/events/apollo-intro
