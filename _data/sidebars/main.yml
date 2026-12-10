@@ -2,23 +2,23 @@ subitems:
   - title: About
     url: /about
   - title: News and Events
-    url: /pages/news-events
+    url: /news-events
   - title: Accessing the Service
     url: /accessing-the-service
   - title: Loading Genomes
-    url: /pages/loading-genomes
+    url: /loading-genomes
   - title: Manual Annotation
-    url: /pages/manual-annotation
+    url: /manual-annotation
   - title: JBrowse Visualisation
-    url: /pages/jbrowse-visualisation
+    url: /jbrowse-visualisation
   - title: Exporting & Sharing
-    url: /pages/exporting-sharing
+    url: /exporting-sharing
   - title: FAQ
-    url: /pages/faq
+    url: /faq
   - title: Acknowledging the Apollo Service
-    url: /pages/acknowledgements
+    url: /acknowledgements
   - title: Contact
-    url: /pages/contact
+    url: /contact
   - title: Team
-    url: /pages/team
+    url: /team
 
