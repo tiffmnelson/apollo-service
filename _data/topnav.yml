@@ -1,7 +1,7 @@
-topnav:
-  - title: Home
-    url: /
+subitems:
   - title: About
-    url: /pages/about
-  - title: Sign up
-    url: https://apollo-portal.genome.edu.au/sign-up
+    url: /about
+  - title: News & Events
+    url: /pages/news-events
+    # Empty topnav - hides the navigation bar
+
