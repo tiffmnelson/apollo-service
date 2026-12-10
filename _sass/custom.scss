@@ -185,3 +185,14 @@ aside,
 aside.toc {
   display: none !important;
 }
+/* Hide top navigation bar completely */
+.navbar,
+.navbar-expand-lg,
+.navbar-light,
+nav,
+header,
+[class*="topnav"],
+[class*="top-nav"] {
+  display: none !important;
+  visibility: hidden !important;
+}
