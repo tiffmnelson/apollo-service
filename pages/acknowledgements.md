@@ -20,7 +20,6 @@ The Australian Apollo Service is supported by:
 - **Bioplatforms Australia** — funding and strategic direction
 - **ARDC** (Australian Research Data Commons) — infrastructure support
 - **AARNet** — network infrastructure
-- **Pawsey Supercomputing Research Centre** — computational resources
 - **NCRIS** (National Collaborative Research Infrastructure Strategy) — core funding
 
 ## Operational Partners
@@ -28,5 +27,5 @@ The Australian Apollo Service is supported by:
 The Australian Apollo Service is operated by:
 
 - **Australian BioCommons** (hosted by The University of Melbourne)
-- **QCIF** (Queensland Cyber Infrastructure Foundation)
+- **QCIF** 
 - **The University of Queensland**
