@@ -15,16 +15,21 @@ toc: false
     <a class="emphasis" href="https://forms.gle/vGqqb1LscmkLeB139">Apply for an Apollo instance</a>
   </aside>
   
-  <main class="index-panel index-right-panel">
-    <h2>Quick Start</h2>
-    <ol>
-      <li><a href="/apollo-service/pages/accessing-the-service">Apply for an Apollo Instance</a></li>
-      <li><a href="/apollo-service/pages/loading-genomes">Prepare your data files</a></li>
-      <li><a href="/apollo-service/pages/loading-genomes">Upload genome assembly and annotations</a></li>
-      <li><a href="/apollo-service/pages/manual-annotation">Perform manual annotation</a></li>
-      <li><a href="/apollo-service/pages/jbrowse-visualisation">Visualise with JBrowse</a></li>
-      <li><a href="/apollo-service/pages/exporting-sharing">Export and share annotations</a></li>
-    </ol>
+ <main class="index-panel index-right-panel">
+    <div class="video-wrapper">
+      <iframe 
+        src="https://apollo.jbrowse.org/demo/" 
+        title="Apollo demo" 
+        frameborder="0" 
+        allow="accelerometer; 
+        autoplay; 
+        clipboard-write; 
+        encrypted-media; 
+        gyroscope; 
+        picture-in-picture; 
+        web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+      </iframe>
+    </div>
   </main>
 </div>
 
