@@ -15,6 +15,10 @@ subitems:
     url: /pages/exporting-sharing
   - title: FAQ
     url: /pages/faq
+  - title: Acknowledging Apollo Service
+    url: /acknowledgements
   - title: Contact
     url: /contact
+  - title: Team
+    url: /team
 
