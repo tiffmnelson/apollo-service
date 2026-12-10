@@ -209,20 +209,14 @@ header,
 [class*="header-container"] {
   display: none !important;
 }
-/* Remove white box highlight from sidebar active page */
-.nav-list .nav-list-item.active {
+/* Hide active page background */
+.nav-list .nav-list-item {
+  background-color: transparent !important;
+}
+
+.nav-list .nav-list-item a {
   background-color: transparent !important;
   box-shadow: none !important;
 }
 
-.nav-list .nav-list-item.active > a {
-  background-color: transparent !important;
-  box-shadow: none !important;
-}
-
-/* Optional: keep text bold/highlighted without the box */
-.nav-list .nav-list-item.active > a {
-  font-weight: bold;
-  color: #205a86;
-}
 
