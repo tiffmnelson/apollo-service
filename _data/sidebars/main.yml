@@ -2,7 +2,7 @@ subitems:
   - title: Home
     url: /
   - title: About
-    url: /pages/about
+    url: /about
   - title: News and Events
     url: /pages/news-events
   - title: Accessing the Service
