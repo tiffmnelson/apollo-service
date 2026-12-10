@@ -6,9 +6,7 @@ layout: page
 
 ## What is the Australian Apollo Service?
 
-The Australian Apollo Service is a workbench for visualising, manipulating, analysing and interpreting life science data — specifically genome assemblies and genome annotations, and enabling the manual curation of genome annotations.
-
-Apollo is a web-based tool for real-time collaborative curation and editing of genome annotations. The Australian Apollo Service provides hosted Apollo instances for Australian-based research groups and consortia, eliminating the need for local installation and system administration.
+The Australian Apollo Service provides hosted Apollo instances for Australian research groups and consortia, giving teams a collaborative workbench for manual curation without the burden of local installation or system administration.
 
 ## Who Operates the Service?
 
