@@ -7,11 +7,9 @@ layout: page
 <div class="index-main-container">
   <aside class="index-panel index-left-panel">
     <h2>Australian Apollo Service</h2>
-    <p>The Australian Apollo Service provides web-based genome curation and editing tools for researchers. Apollo is a web-browser accessible system facilitating real-time collaborative curation and genome annotation editing.</p>
+    <p>The Australian Apollo Service provides web-based genome curation and editing tools for researchers. Apollo is a web accessible system facilitating real-time collaborative curation and genome annotation editing.</p>
     
-    <p>We provide a hosted Apollo Portal where your genome assembly and supporting evidence files can be hosted, and all the system administration is taken care of, so you and your team can focus on the annotation curation itself.</p>
-    
-    <p>Apollo Portal is free to use for Australian-based research groups and research consortia and is resourced to support genomes of any size.</p>
+    <p>We provide you with a hosted Apollo instance where your genome assembly and evidence files can be hosted, handling all system administration so you and your team can focus on curation.</p>
     
     <a class="emphasis" href="https://forms.gle/vGqqb1LscmkLeB139">Apply for an Apollo instance</a>
   </aside>
@@ -19,12 +17,12 @@ layout: page
   <main class="index-panel index-right-panel">
     <h2>Quick Start</h2>
     <ol>
-      <li><a href="/pages/accessing-the-service">Apply for an Apollo Instance</a></li>
-      <li><a href="/pages/loading-genomes">Prepare your data files</a></li>
-      <li><a href="/pages/loading-genomes">Upload genome assembly and annotations</a></li>
-      <li><a href="/pages/manual-annotation">Perform manual annotation</a></li>
-      <li><a href="/pages/jbrowse-visualisation">Visualise with JBrowse</a></li>
-      <li><a href="/pages/exporting-sharing">Export and share annotations</a></li>
+      <li><a href="/apollo-service/pages/accessing-the-service">Apply for an Apollo Instance</a></li>
+      <li><a href="/apollo-service/pages/loading-genomes">Prepare your data files</a></li>
+      <li><a href="/apollo-service/pages/loading-genomes">Upload genome assembly and annotations</a></li>
+      <li><a href="/apollo-service/pages/manual-annotation">Perform manual annotation</a></li>
+      <li><a href="/apollo-service/pages/jbrowse-visualisation">Visualise with JBrowse</a></li>
+      <li><a href="/apollo-service/pages/exporting-sharing">Export and share annotations</a></li>
     </ol>
   </main>
 </div>
