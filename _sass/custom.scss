@@ -178,4 +178,10 @@ aside,
   pointer-events: auto !important;
   z-index: 100 !important;
 }
-
+/* Hide "On This Page" section */
+.toc,
+[class*="table-of-contents"],
+[class*="on-this-page"],
+aside.toc {
+  display: none !important;
+}
