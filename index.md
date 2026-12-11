@@ -7,7 +7,6 @@ toc: false
 
 <div class="index-main-container">
   <aside class="index-panel index-left-panel">
-    <h2>Australian Apollo Service</h2>
     <p>The Australian Apollo Service provides web-based genome curation and editing tools for researchers. Apollo is a web accessible system facilitating real-time collaborative curation and genome annotation editing.</p>
     
     <p>We provide you with a hosted Apollo instance where your genome assembly and evidence files can be hosted, handling all system administration so you and your team can focus on curation.</p>
