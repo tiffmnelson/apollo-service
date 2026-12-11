@@ -15,21 +15,8 @@ toc: false
     <a class="emphasis" href="https://forms.gle/vGqqb1LscmkLeB139">Apply for an Apollo instance</a>
   </aside>
   
- <main class="index-panel index-right-panel">
-    <div class="video-wrapper">
-      <iframe 
-        src="https://apollo.jbrowse.org/demo/" 
-        title="Apollo demo" 
-        frameborder="0" 
-        allow="accelerometer; 
-        autoplay; 
-        clipboard-write; 
-        encrypted-media; 
-        gyroscope; 
-        picture-in-picture; 
-        web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-      </iframe>
-    </div>
+  <main class="index-panel index-right-panel">
+    <img src="/assets/img/apollo-demo-view.png" alt="Apollo genome curation interface" class="index-image">
   </main>
 </div>
 
