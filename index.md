@@ -16,13 +16,13 @@ toc: false
   </aside>
   
   <main class="index-panel index-right-panel">
-    <img src="/assets/img/apollo-demo-view.png" alt="Apollo genome curation interface" class="index-image">
+    <img src="https://github.com/tiffmnelson/apollo-service/blob/main/assets/img/apollo-demo-view.png" alt="Apollo genome curation interface" class="index-image">
   </main>
 </div>
 
 ## How to Cite
 
-> This work was supported by the Australian Apollo Service https://apollo-portal.genome.edu.au/ provided by Australian BioCommons and Operational Partners.
+> This work was supported by the Australian Apollo Service https:TO BE UPDATED/ provided by Australian BioCommons and Operational Partners.
 
 ## Acknowledgements
 
