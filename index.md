@@ -16,7 +16,7 @@ toc: false
   </aside>
   
   <main class="index-panel index-right-panel">
-    <img src="https://github.com/tiffmnelson/apollo-service/blob/main/assets/img/apollo-demo-view.png" alt="Apollo genome curation interface" class="index-image">
+    <img src="https://via.placeholder.com/600x400" alt="Apollo genome curation interface" class="index-image">
   </main>
 </div>
 
