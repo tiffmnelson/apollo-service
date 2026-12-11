@@ -1,3 +1,4 @@
+---
 title: Frequently Asked Questions
 description: How to prepare and upload genome assemblies and annotations to Apollo
 toc: false
